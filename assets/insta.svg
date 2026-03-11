@@ -1,0 +1,9 @@
+<svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect id="insta 1" width="17" height="17" fill="url(#pattern0_82_210)"/>
+<defs>
+<pattern id="pattern0_82_210" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_82_210" transform="scale(0.030303)"/>
+</pattern>
+<image id="image0_82_210" data-name="insta.png" width="33" height="33" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAhCAYAAABX5MJvAAAACXBIWXMAAAsTAAALEwEAmpwYAAABsklEQVRYhcWX7VXCQBBFLzkUECsQO1g7wArQCsAKpAOwAqECKAErQCsgVkA6IB08f0xyCJDA5kvvOfnDfsybWWZ3pieJAobACHBFgzWJgCUQX4xIyn9O0lbdspI0yNvNCxhLOnQsIGOfF9KTHccA2AFhi+G/RQw8AkmQ/rD6YwFgjk8BepKGwLZDYwnmtSsZuwuwTOiKGHjAwr4sGA8BF2Bh6YovzFuATckc12+w+SeW+xlDYMypU8/AeyrkrXQ3SesKqbWTNNTp3XL+TdIU9GUSlKq7ZAM8pVG4xjqdF/tu7CsiBl45nq/P/Bff+b4iqgjIiCjOiFoiIm4fQRmLtkR81xQAFr2oDRE3N7nBTxsiOsdHRNjQxn0bIkYNRbg2RDjqR2Pis9b3OGY1RXit8/1jTrHHqQofeL7QVbJjjZ9nIVapTX03rpqic2CPnXWR8dmV8VLq1BMDzNMVx4sspEFx1Kf6w5THNVibEQc0v5abEgVYsZL8k4A1ad+RYHXgf2B2c7VhlVqzDaYq6EWRtPgD4wdZMVzYEOc78y6icpA0lxSe28wa4jIczZ/yhGMrWMgviLow83S1BL4AAAAASUVORK5CYII="/>
+</defs>
+</svg>

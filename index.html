@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOLIA APP | Versão Folião</title>
+  <meta name="description" content="FOLIA APP para foliões: radar de grupo, match de proximidade, carteira de abadás, guia de blocos e segurança real com modo offline e mesh.">
+  <link rel="preload" href="./assets/fonts/BDSupperBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/BDSupperRegular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-stage">
+      <img class="hero-bg" src="./assets/images/gallery/04.png" alt="Palco e multidão no carnaval">
+      <img class="hero-moldura" src="./assets/images/video-moldura.png" alt="">
+      <img class="hero-folhas" src="./assets/images/video-folhas.png" alt="">
+      <img class="hero-planta" src="./assets/images/video-planta.png" alt="">
+      <img class="hero-boca" src="./assets/images/video-boca.png" alt="">
+    </div>
+    <div class="hero-overlay"></div>
+    <img class="flower-left" src="./assets/images/flower-left.png" alt="">
+    <img class="flower-right" src="./assets/images/flower-right.png" alt="">
+
+    <nav class="nav container">
+      <div class="brand">
+        <img src="./assets/images/logo.png" alt="FOLIA APP">
+        <span>FOLIA APP</span>
+      </div>
+      <a class="btn btn-outline" href="#simulador">Ver experiência</a>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="badge">● MODO RUA • MESH • OFFLINE FIRST</p>
+      <h1>O app do folião que funciona quando a internet não funciona.</h1>
+      <p>Encontre seu grupo no meio da multidão, guarde ingressos offline, receba rota do bloco via Mesh e tenha um botão de segurança real.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#simulador">Explorar telas do app</a>
+        <a class="btn btn-ghost" href="#onboarding">Como começa</a>
+        <a class="btn btn-outline" href="https://www.youtube.com/watch?v=So1RcayNqi0" target="_blank" rel="noopener noreferrer">Ver vídeo oficial</a>
+      </div>
+      <div class="hero-kpis">
+        <div><strong>14 nós</strong><span>detectados na rede Mesh</span></div>
+        <div><strong>3/7 online</strong><span>amigos ativos no Radar</span></div>
+        <div><strong>47 dias</strong><span>para o Carnaval 2026</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h2>FOLIA APP na rua, na prática</h2>
+      <p class="lead">Tudo foi desenhado para funcionar com uma mão, no calor, no som alto, no meio do bloco e sem depender de 4G.</p>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>📡 Radar de Grupo</h3>
+          <p>Veja Mari a 80m, Rafa a 320m e receba alerta quando alguém se afasta do grupo.</p>
+        </article>
+        <article class="feature">
+          <h3>💬 Match de Proximidade</h3>
+          <p>Conheça quem está no mesmo bloco agora com áudio curto via Mesh, sem catálogo fake.</p>
+        </article>
+        <article class="feature">
+          <h3>🎟️ Carteira de Abadás</h3>
+          <p>Ingressos e QR code disponíveis offline na entrada, com compartilhamento e transferência.</p>
+        </article>
+        <article class="feature">
+          <h3>🧭 Guia Dinâmico</h3>
+          <p>Rota, pontos de água, banheiro, segurança e avisos da galera atualizados durante a festa.</p>
+        </article>
+        <article class="feature">
+          <h3>🛡️ Botão de Segurança</h3>
+          <p>Toque longo de 3 segundos envia alerta, localização e ativa proteção mesmo sem internet.</p>
+        </article>
+        <article class="feature">
+          <h3>⚙️ Privacidade Real</h3>
+          <p>Você controla quem vê localização exata, distância aproximada e visibilidade no Match.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulador" class="section section-dark">
+      <div class="container">
+        <h2>Simulador visual das telas</h2>
+        <p class="lead">Conteúdo completo seguindo o briefing do produto para a versão folião.</p>
+
+        <div class="simulator">
+          <aside class="sim-menu">
+            <button class="tab-btn active" data-screen="home">Home / Modo Rua</button>
+            <button class="tab-btn" data-screen="radar">Radar de Grupo</button>
+            <button class="tab-btn" data-screen="match">Match de Proximidade</button>
+            <button class="tab-btn" data-screen="ingressos">Carteira de Abadás</button>
+            <button class="tab-btn" data-screen="guia">Guia de Blocos</button>
+            <button class="tab-btn" data-screen="seguranca">Botão de Segurança</button>
+            <button class="tab-btn" data-screen="perfil">Perfil do Usuário</button>
+          </aside>
+
+          <div class="phone-wrap">
+            <article class="phone-screen active" data-screen="home">
+              <div class="phone-top">
+                <span>FoliaApp</span>
+                <span>Oi, Caio 👋</span>
+              </div>
+              <div class="countdown">
+                <div><strong id="days">47</strong><span>Dias</span></div>
+                <div><strong id="hours">12</strong><span>Horas</span></div>
+                <div><strong id="mins">34</strong><span>Min</span></div>
+              </div>
+              <div class="status">● MODO RUA ATIVO · 14 nós próximos · 3 de 7 amigos online</div>
+              <button class="full-btn">📡 VER RADAR DO GRUPO</button>
+              <ul class="list">
+                <li><b>Rafa</b><span>📡 320m à esquerda</span></li>
+                <li><b>Mari</b><span>📡 80m · mesma rua</span></li>
+                <li><b>Duda</b><span>❓ sem sinal há 12min</span></li>
+              </ul>
+              <div class="alert">⚡ O bloco vira na Rua Primeiro de Março em aprox. 8 minutos.</div>
+              <div class="bottom-nav">🏠 Home · 📡 Radar · 💬 Match · 🎟️ Ingressos · ☰ Mais</div>
+            </article>
+
+            <article class="phone-screen" data-screen="radar">
+              <div class="phone-top">
+                <span>← Radar do Grupo</span>
+                <span>● MESH ATIVA</span>
+              </div>
+              <div class="map-box">
+                <p>MAPA OFFLINE · CENTRO RJ</p>
+                <span>📍 Você</span>
+                <span>👤 Mari · 80m</span>
+                <span>👤 Rafa · 320m</span>
+                <span>❓ Duda · sem sinal</span>
+              </div>
+              <div class="legend">● Você · ● Grupo · ❓ Sem sinal · 🟠 Ponto patrocinador</div>
+              <ul class="list">
+                <li><b>Mari Souza</b><span>Última atualização: agora</span></li>
+                <li><b>Rafa Oliveira</b><span>320m · Praça XV</span></li>
+                <li><b>Duda Castro</b><span>Arco do Teles · 12min</span></li>
+              </ul>
+              <div class="chip-row">
+                <span>👋 Acena</span><span>📍 Manda minha loc</span><span>🚨 Estou bem</span><span>⏳ Espera aí</span>
+              </div>
+            </article>
+
+            <article class="phone-screen" data-screen="match">
+              <div class="phone-top">
+                <span>← Match de Proximidade</span>
+                <span>● MODO ENCONTRO</span>
+              </div>
+              <p class="tiny">3 pessoas próximas com modo ativo · raio 500m via Mesh</p>
+              <div class="person-card">
+                <h4>Ana, 26 · 280m</h4>
+                <p>"Primeira vez no Boitatá, alguém me explica a letra do hino 😂"</p>
+                <div class="chip-row"><span>🎤 Mandar áudio 10s</span><span>👋 Acenar</span></div>
+              </div>
+              <div class="person-card">
+                <h4>Pedro, 29 · 410m</h4>
+                <p>"Procurando galera pra ir pro Monobloco depois"</p>
+                <div class="chip-row"><span>🎤 Mandar áudio 10s</span><span>👋 Acenar</span></div>
+              </div>
+              <div class="person-card">
+                <h4>Lua, 24 · 90m</h4>
+                <p>"Turista de BH aqui, alguém salva?"</p>
+                <div class="chip-row"><span>🎤 Mandar áudio 10s</span><span>👋 Acenar</span></div>
+              </div>
+            </article>
+
+            <article class="phone-screen" data-screen="ingressos">
+              <div class="phone-top">
+                <span>← Meus Ingressos</span>
+                <span>● MODO OFFLINE</span>
+              </div>
+              <div class="ticket">
+                <h4>CORDÃO DO BOITATÁ</h4>
+                <p>Sábado, 14 fev 2026 · Praça XV · Centro RJ</p>
+                <div class="qr"></div>
+                <p>CB2026-00847-GRL · VÁLIDO</p>
+              </div>
+              <div class="ticket muted">
+                <h4>CARNABEIRÃO 2026</h4>
+                <p>ABADÁ VIP · 2 unidades</p>
+                <p>1 de 2 · 2 de 2</p>
+              </div>
+              <div class="chip-row"><span>Ver detalhes</span><span>Compartilhar</span><span>Transferir</span></div>
+            </article>
+
+            <article class="phone-screen" data-screen="guia">
+              <div class="phone-top">
+                <span>Guia de Blocos</span>
+                <span>📍 Rio de Janeiro</span>
+              </div>
+              <div class="status">📥 GUIA BAIXADO · Atualizado há 23 min</div>
+              <div class="block-item">
+                <h4>CORDÃO DO BOITATÁ</h4>
+                <p>🟢 Acontecendo agora · Praça XV → Cinelândia · 12.400 confirmados</p>
+                <p>📡 "Bloco vira na Rua do Ouvidor em ~5 min"</p>
+              </div>
+              <div class="block-item">
+                <h4>MONOBLOCO</h4>
+                <p>📅 Amanhã · Aterro do Flamengo · 31.000 confirmados</p>
+              </div>
+              <div class="block-item">
+                <h4>BLOCO DA PRETA</h4>
+                <p>🎟️ Com abadá · R$ 180 — R$ 320</p>
+              </div>
+            </article>
+
+            <article class="phone-screen" data-screen="seguranca">
+              <div class="phone-top">
+                <span>🛡️ Botão de Segurança</span>
+                <span>Passo 3/3</span>
+              </div>
+              <div class="danger-ring">3...2...1</div>
+              <ul class="list">
+                <li><b>Contato 1</b><span>Mãe · (11) 99999-0001</span></li>
+                <li><b>Contato 2</b><span>Rafa · (21) 98888-0002</span></li>
+              </ul>
+              <div class="alert danger">🚨 ALERTA ENVIADO · localização compartilhada com contatos e nós Mesh próximos.</div>
+              <div class="chip-row"><span>Estou bem</span><span>Ligar 190</span></div>
+            </article>
+
+            <article class="phone-screen" data-screen="perfil">
+              <div class="phone-top">
+                <span>← Perfil</span>
+                <span>@caiofolia</span>
+              </div>
+              <div class="profile">
+                <div class="avatar">CM</div>
+                <h4>Caio Mendonça</h4>
+                <p>Rio de Janeiro · 4º Carnaval no FoliaApp</p>
+              </div>
+              <div class="stats-grid">
+                <div><b>23</b><span>Blocos curtidos</span></div>
+                <div><b>47,3km</b><span>Percorridos</span></div>
+                <div><b>12</b><span>Conexões Match</span></div>
+                <div><b>14</b><span>Avaliações</span></div>
+              </div>
+              <ul class="list">
+                <li><b>🏅 Folião Veterano</b><span>4 carnavais seguidos</span></li>
+                <li><b>🏅 Radar Mestre</b><span>Grupo nunca se perdeu</span></li>
+                <li><b>🔒 Segurança Primeiro</b><span>Configure o botão</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container gallery">
+      <h2>Visual da experiência</h2>
+      <div class="gallery-grid">
+        <img src="./assets/images/gallery/01.png" alt="Foliões no carnaval">
+        <img src="./assets/images/gallery/02.png" alt="Palco e festa">
+        <img src="./assets/images/gallery/03.png" alt="Galera no bloco">
+        <img src="./assets/images/gallery/04.png" alt="Energia de carnaval">
+      </div>
+    </section>
+
+    <section id="onboarding" class="section section-accent">
+      <div class="container">
+        <h2>Onboarding em 4 telas</h2>
+        <div class="onboarding">
+          <article><h3>1. Funciona sem internet</h3><p>O app continua ativo quando a rede das operadoras trava.</p></article>
+          <article><h3>2. Rede Mesh</h3><p>Seu celular vira nó e ajuda o grupo a manter comunicação local.</p></article>
+          <article><h3>3. Tudo offline</h3><p>Ingressos, guia e recursos essenciais continuam disponíveis.</p></article>
+          <article><h3>4. Segurança real</h3><p>Botão de segurança envia alerta e localização sem depender de 4G.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Notificações e microcopys do produto</h2>
+      <div class="copy-grid">
+        <article class="copy-card"><p>“Rafa acabou de entrar na rede Mesh. O grupo está se formando.”</p></article>
+        <article class="copy-card"><p>“⚡ Bloco muda de rota em ~10min. Info da galera via Mesh.”</p></article>
+        <article class="copy-card"><p>“✅ Grupo atualizado” · “✅ Ingresso adicionado” · “✅ Localização compartilhada”</p></article>
+        <article class="copy-card"><p>“Sem conexão com internet. Modo offline ativo — a maioria das funções continua funcionando.”</p></article>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="container cta-inner">
+        <h2>FOLIA APP — seu Carnaval mais seguro, conectado e inesquecível</h2>
+        <p>Junte sua galera, acompanhe o bloco em tempo real e aproveite cada momento com mais liberdade na rua.</p>
+        <a class="btn btn-primary" href="#">Quero usar o FOLIA APP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>FOLIA APP · Projeto individual do folião</p>
+      <p>Radar · Match · Ingressos · Guia · Segurança</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

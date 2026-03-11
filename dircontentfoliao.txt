@@ -1,0 +1,1110 @@
+FOLIAAPP — CONTEÚDO COMPLETO DO APP SIMULADO
+Documento de Conteúdo para Desenvolvimento de Todas as Telas
+Tom de voz: direto, jovem, útil, sem frescura. Zero corporativo.
+
+
+TELA 1 — HOME / MODO RUA
+
+ESTADO 1A — HOME ANTES DO CARNAVAL (modo padrão, fora do evento)
+Barra superior:
+FoliaApp
+[ícone sino notificações] [ícone avatar usuário]
+Saudação dinâmica:
+Oi, Caio 👋
+Faltam 47 dias pro Carnaval
+Card principal — Countdown animado:
+━━━━━━━━━━━━━━━━━━━━━━━
+  47      12      34
+ DIAS   HORAS  MINUTOS
+━━━━━━━━━━━━━━━━━━━━━━━
+Carnaval 2026 · Rio de Janeiro
+Banner de status de rede Mesh:
+● MODO MESH INATIVO
+  Você está fora do alcance de outros nós.
+  Ative quando estiver no evento.
+Seção: Seus próximos eventos
+SEUS EVENTOS
+─────────────────────────────
+🎉  Bloco Cordão do Boitatá
+    Sáb, 14 fev · Centro RJ
+    1 abadá confirmado
+    [Ver ingresso]
+
+🎉  Carnabeirão 2026
+    Sex, 13 fev · Ribeirão Preto
+    2 abadás confirmados
+    [Ver ingressos]
+─────────────────────────────
+[+ Adicionar evento]
+Seção: Seu grupo
+SEU GRUPO — FOLIA 2026
+─────────────────────────────
+[avatar] Rafa          offline
+[avatar] Mari          offline
+[avatar] Duda          offline
+[avatar] +3 pessoas
+─────────────────────────────
+[Gerenciar grupo]
+Seção: Descubra blocos
+BLOCOS PERTO DE VOCÊ
+─────────────────────────────
+📍 Rio de Janeiro · Centro
+
+  Cordão do Boitatá
+  Centro RJ · Sáb 14 fev · 16h
+  ★ 4.9 · 12.400 confirmados
+  [Quero ir]
+
+  Bloco da Preta
+  Flamengo · Dom 15 fev · 14h
+  ★ 4.8 · 8.700 confirmados
+  [Quero ir]
+
+  Monobloco
+  Aterro do Flamengo · Sáb 14 fev · 13h
+  ★ 5.0 · 31.000 confirmados
+  [Quero ir]
+
+  [Ver todos os blocos →]
+─────────────────────────────
+Banner de segurança:
+╔══════════════════════════════╗
+║  🛡️  Configure seu Botão     ║
+║  de Segurança antes da festa ║
+║  Leva 30 segundos.           ║
+║  [Configurar agora]          ║
+╚══════════════════════════════╝
+Bottom navigation:
+[🏠 Home] [📡 Radar] [💬 Match] [🎟️ Ingressos] [☰ Mais]
+
+ESTADO 1B — HOME DURANTE O EVENTO (Modo Rua ativo)
+Barra superior:
+● MODO RUA ATIVO
+[ícone sino] [ícone avatar]
+(barra com cor de destaque vibrante — laranja ou verde neon, o designer decide)
+Card de status em tempo real:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  VOCÊ ESTÁ EM:
+  Cordão do Boitatá
+  Centro RJ · Iniciou há 1h23min
+
+  🔵 Rede Mesh: ATIVA
+  14 nós próximos detectados
+  Seus amigos: 3 de 7 online
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Ação rápida — destaque total:
+[📡 VER RADAR DO GRUPO]
+(botão grande, ocupa largura total, pulsando)
+Status dos amigos — rápido:
+SEU GRUPO AGORA
+────────────────────────────
+[avatar] Rafa   📡 320m à esquerda
+[avatar] Mari   📡 80m · mesma rua
+[avatar] Duda   ❓ sem sinal há 12min
+────────────────────────────
+Card de alerta contextual:
+⚡ ATENÇÃO
+O bloco vai virar na Rua Primeiro
+de Março em aprox. 8 minutos.
+Informação via Mesh da galera à frente.
+Match ativo:
+💬 MATCH DE PROXIMIDADE
+3 pessoas no mesmo bloco
+ativaram o modo de encontro
+[Ver quem está por aí →]
+Ação de segurança sempre visível:
+[🛡️ Botão de Segurança — toque longo para ativar]
+
+
+TELA 2 — RADAR DE GRUPO (MESH)
+
+ESTADO 2A — RADAR ATIVO COM GRUPO LOCALIZADO
+Barra superior:
+← Radar do Grupo
+● MESH ATIVA · 14 nós
+[ícone configurações]
+Mapa central (simulado — área de mapa fake):
+╔══════════════════════════════════════╗
+║                                      ║
+║   [MAPA OFFLINE — Centro RJ]         ║
+║                                      ║
+║      [📍VOCÊ]                        ║
+║            →→→                       ║
+║                    [👤 Mari · 80m]   ║
+║                                      ║
+║  [👤 Rafa · 320m]                    ║
+║                                      ║
+║         [❓ Duda · sem sinal]        ║
+║                                      ║
+║  [🟠 Ponto Brahma]  [🟢 Saída]      ║
+╚══════════════════════════════════════╝
+
+[−]  [+]  [📍 Me centralizar]
+Legenda abaixo do mapa:
+● Você     ● Grupo    ● Sem sinal
+🟠 Ponto patrocinador  🟢 Saída do bloco
+Lista de membros do grupo:
+GRUPO · FOLIA 2026  (7 pessoas)
+──────────────────────────────────────
+[avatar] VOCÊ
+         Rua Primeiro de Março, 45
+         Localização exata · agora
+
+[avatar] Mari Souza       ● ONLINE
+         80m de você · Rua ao lado
+         Última atualização: agora
+         [Mandar mensagem via Mesh]
+
+[avatar] Rafa Oliveira    ● ONLINE
+         320m de você · Praça XV
+         Última atualização: 43seg
+         [Mandar mensagem via Mesh]
+
+[avatar] Duda Castro      ❓ SEM SINAL
+         Última localização: Arco do Teles
+         Última atualização: 12min atrás
+         [Mandar mensagem via Mesh]
+
+[avatar] Bia Torres       ● ONLINE
+         Via nó proxy · 1,2km
+         Provavelmente saindo do bloco
+         [Mandar mensagem via Mesh]
+
+[avatar] João Melo        ● ONLINE
+         450m · Rua do Ouvidor
+         Última atualização: 1min
+         [Mandar mensagem via Mesh]
+
+[avatar] Carol Lima       ● ONLINE
+         210m · Próximo ao trio
+         Última atualização: 28seg
+         [Mandar mensagem via Mesh]
+──────────────────────────────────────
+[+ Adicionar pessoa ao grupo]
+Mensagem rápida via Mesh:
+MANDAR MENSAGEM VIA MESH
+(funciona sem internet)
+──────────────────────────────────────
+[👋 Acena]  [📍 Manda minha loc]
+[🚨 Estou bem]  [⏳ Espera aí]
+[✍️ Digitar mensagem curta...]
+──────────────────────────────────────
+Mensagens limitadas a 160 caracteres
+para garantir entrega via Mesh
+
+ESTADO 2B — RADAR COM POUCOS NÓS (rede fraca)
+Banner de aviso:
+⚠️ REDE MESH FRACA
+Apenas 2 nós detectados próximos.
+A localização pode demorar mais.
+Quanto mais gente com o app,
+mais forte fica a rede.
+[Convidar amigos para o grupo]
+Status dos membros:
+[avatar] Mari Souza   ● ONLINE  · 80m
+[avatar] Rafa Oliveira  ❓ SEM SINAL · 12min
+[avatar] Duda Castro    ❓ SEM SINAL · 8min
+[avatar] +4 pessoas     ❓ SEM SINAL
+Dica contextual:
+💡 DICA MESH
+Peça para seus amigos deixarem
+o app aberto em segundo plano.
+Cada celular ativo fortalece
+a rede para todo o grupo.
+
+ESTADO 2C — ALERTA DE SEPARAÇÃO
+Notificação push / banner urgente:
+🚨 DUDA SE AFASTOU DO GRUPO
+Última localização conhecida:
+Arco do Teles · há 18 minutos
+Distância estimada: +800m
+
+[Ver última localização]
+[Mandar mensagem de Mesh]
+[Ligar para Duda]
+
+ESTADO 2D — MENSAGENS RECEBIDAS VIA MESH
+Feed de mensagens do grupo:
+MENSAGENS DO GRUPO · MESH
+──────────────────────────────────────
+Rafa  · agora
+  📍 Mandou localização
+  [Ver no mapa]
+
+Mari  · 2min atrás
+  "Estou na saída da Praça XV,
+   esperando vocês aqui! 👋"
+
+Sistema  · 5min atrás
+  ⚡ Bloco virando em aprox. 5min
+  Informação via Mesh
+
+Carol  · 8min atrás
+  "Estou bem" ✅
+
+Duda  · 18min atrás
+  "Espera aí" ⏳
+  (última mensagem antes de perder sinal)
+──────────────────────────────────────
+[Digitar mensagem · 160 caracteres max]
+[📍 Compartilhar minha localização]
+
+
+TELA 3 — MATCH DE PROXIMIDADE
+
+ESTADO 3A — ENTRADA NA FUNCIONALIDADE
+Tela de boas-vindas da função:
+💬 MATCH DE PROXIMIDADE
+
+Não é Tinder.
+É diferente.
+
+Veja quem está no mesmo bloco
+que você agora — e que também
+quer conhecer gente nova.
+
+Sem catálogo. Sem filtro de foto
+de 3 anos atrás. Sem ghosting.
+
+Uma mensagem de voz de 10 segundos.
+Uma pessoa real. Agora.
+
+[ATIVAR MODO ENCONTRO]
+[Agora não]
+
+● Sua visibilidade fica ativa
+  enquanto você estiver no bloco.
+  Você desativa quando quiser.
+
+ESTADO 3B — MODO ENCONTRO ATIVO — LISTA DE PESSOAS PRÓXIMAS
+Barra superior:
+← Match de Proximidade
+● MODO ENCONTRO ATIVO
+[Desativar]
+Status:
+VOCÊ ESTÁ NO:
+Cordão do Boitatá · Centro RJ
+
+3 pessoas próximas com modo ativo
+Raio: 500m · via Mesh
+Cards de pessoas (simulados):
+
+Card 1:
+╔═════════════════════════════════╗
+║  [avatar genérico — sem foto]   ║
+║                                 ║
+║  Ana, 26                        ║
+║  📍 280m de você                ║
+║  No bloco há: 2h14min           ║
+║                                 ║
+║  "Primeira vez no Boitatá,      ║
+║   alguém me explica a letra     ║
+║   do hino 😂"                   ║
+║                                 ║
+║  [🎤 Mandar áudio de 10seg]     ║
+║  [👋 Acenar]                    ║
+╚═════════════════════════════════╝
+
+Card 2:
+╔═════════════════════════════════╗
+║  [avatar genérico — sem foto]   ║
+║                                 ║
+║  Pedro, 29                      ║
+║  📍 410m de você                ║
+║  No bloco há: 45min             ║
+║                                 ║
+║  "Procurando galera pra         ║
+║   ir pro Monobloco depois"      ║
+║                                 ║
+║  [🎤 Mandar áudio de 10seg]     ║
+║  [👋 Acenar]                    ║
+╚═════════════════════════════════╝
+
+Card 3:
+╔═════════════════════════════════╗
+║  [avatar genérico — sem foto]   ║
+║                                 ║
+║  Lua, 24                        ║
+║  📍 90m de você                 ║
+║  No bloco há: 3h01min           ║
+║                                 ║
+║  "Turista de BH aqui,           ║
+║   alguém salva?"                ║
+║                                 ║
+║  [🎤 Mandar áudio de 10seg]     ║
+║  [👋 Acenar]                    ║
+╚═════════════════════════════════╝
+
+Rodapé informativo:
+──────────────────────────────────────
+ℹ️  Fotos não são exibidas por padrão.
+    O match começa pelo áudio.
+    Só troca contato quem quiser.
+    Sua localização exata nunca
+    é revelada — só distância aprox.
+──────────────────────────────────────
+
+ESTADO 3C — APÓS ACENAR / ÁUDIO ENVIADO
+Tela de conversa iniciada:
+╔═════════════════════════════════╗
+║  [avatar] Ana, 26  · 280m      ║
+║  ● via Mesh · sem internet      ║
+╚═════════════════════════════════╝
+
+──────────────────────────────────
+  Você aceneu para Ana 👋  · agora
+
+  Ana aceitou o aceno ✅  · agora
+──────────────────────────────────
+
+  [🎤 Gravar áudio — segure]
+  [📍 Mandar minha localização]
+  [Trocar contato]
+  [Bloquear]
+
+ℹ️  Conversa via Mesh.
+    Funciona sem internet.
+    Mensagens somem após 24h.
+
+ESTADO 3D — MODO ENCONTRO DESATIVADO
+MODO ENCONTRO DESATIVADO
+
+Você não aparece mais
+para outras pessoas.
+
+Suas conversas ativas
+continuam funcionando.
+
+[REATIVAR MODO ENCONTRO]
+
+
+TELA 4 — CARTEIRA DE ABADÁS
+
+ESTADO 4A — CARTEIRA COM INGRESSOS
+Barra superior:
+← Meus Ingressos
+[ícone adicionar +]
+Banner de status:
+● MODO OFFLINE ATIVO
+  Todos os ingressos disponíveis
+  sem necessidade de internet.
+Lista de ingressos:
+
+Ingresso 1 — Disponível para uso:
+╔═══════════════════════════════════╗
+║  🎉 CORDÃO DO BOITATÁ            ║
+║  ─────────────────────────────── ║
+║  Sábado, 14 de fevereiro de 2026 ║
+║  Concentração: 16h00             ║
+║  Centro RJ · Praça XV            ║
+║  ─────────────────────────────── ║
+║  ABADÁ — SETOR GERAL             ║
+║  Caio Mendonça                   ║
+║  ─────────────────────────────── ║
+║                                  ║
+║  ████████████████████            ║
+║  ████  [QR CODE FAKE]  ████      ║
+║  ████████████████████            ║
+║                                  ║
+║  CB2026-00847-GRL                ║
+║  ─────────────────────────────── ║
+║  ● VÁLIDO · NÃO UTILIZADO        ║
+╚═══════════════════════════════════╝
+[Ver detalhes]  [Compartilhar com amigo]
+
+Ingresso 2 — Dois ingressos (casal):
+╔═══════════════════════════════════╗
+║  🎉 CARNABEIRÃO 2026             ║
+║  ─────────────────────────────── ║
+║  Sexta, 13 de fevereiro de 2026  ║
+║  Portões: 20h00                  ║
+║  Ribeirão Preto · Arena Eurobike ║
+║  ─────────────────────────────── ║
+║  ABADÁ VIP — 2 unidades          ║
+║  Caio Mendonça + convidado       ║
+║  ─────────────────────────────── ║
+║  [1 de 2]  [2 de 2]              ║
+║  ─────────────────────────────── ║
+║  ● VÁLIDO · NÃO UTILIZADO        ║
+╚═══════════════════════════════════╝
+[Ver ingressos]  [Transferir ingresso]
+
+Ingresso 3 — Já utilizado:
+╔═══════════════════════════════════╗
+║  🎊 BLOCO PRÉ-CARNAVAL BRAHMA    ║
+║  ─────────────────────────────── ║
+║  Sáb, 31 de janeiro de 2026      ║
+║  Largo da Carioca · RJ           ║
+║  ─────────────────────────────── ║
+║  ✅ UTILIZADO                    ║
+║  Entrada validada: 15h23         ║
+╚═══════════════════════════════════╝
+
+Botão de adicionar:
+──────────────────────────────────────
+[+ Adicionar ingresso]
+  Escaneie o QR Code do seu e-mail
+  ou cole o código do ingresso
+──────────────────────────────────────
+
+ESTADO 4B — INGRESSO EXPANDIDO (toque para abrir)
+Tela de ingresso individual em fullscreen:
+╔═══════════════════════════════════════╗
+║                                       ║
+║  CORDÃO DO BOITATÁ                    ║
+║  Carnaval 2026                        ║
+║                                       ║
+║  Sábado, 14 de fevereiro              ║
+║  Concentração 16h · Centro RJ         ║
+║                                       ║
+║  ┌───────────────────────────────┐    ║
+║  │                               │    ║
+║  │   ████████████████████████   │    ║
+║  │   ██                     ██  │    ║
+║  │   ██   [QR CODE GRANDE]  ██  │    ║
+║  │   ██                     ██  │    ║
+║  │   ████████████████████████   │    ║
+║  │                               │    ║
+║  └───────────────────────────────┘    ║
+║                                       ║
+║  CB2026-00847-GRL                     ║
+║  Caio Mendonça                        ║
+║  ABADÁ · SETOR GERAL                  ║
+║                                       ║
+║  ● Ingresso válido e não utilizado    ║
+║                                       ║
+║  ⚡ Funciona offline                  ║
+║  Não precisa de internet na entrada   ║
+║                                       ║
+╚═══════════════════════════════════════╝
+
+[← Voltar]  [Compartilhar]  [Transferir]
+
+ESTADO 4C — RETIRADA DE ABADÁ FÍSICO (agendamento)
+Tela de agendamento de retirada:
+RETIRADA DO SEU ABADÁ
+Carnabeirão 2026
+
+Agende o horário de retirada e
+evite fila. Simples assim.
+
+LOCAL DE RETIRADA:
+📍 Arena Eurobike — Portão A
+   Sex, 13 fev · 14h às 19h
+
+ESCOLHA SEU HORÁRIO:
+──────────────────────────────────
+  [14h00]  [14h30]  [15h00]
+  [15h30]  [16h00]  [16h30] ← poucos
+  [17h00] LOTADO  [17h30] LOTADO
+  [18h00]  [18h30]  [19h00]
+──────────────────────────────────
+
+[CONFIRMAR HORÁRIO: 16h30]
+
+ℹ️  Você receberá um lembrete
+    1 hora antes via Mesh e
+    notificação push.
+
+
+TELA 5 — GUIA DINÂMICO DE BLOCOS
+
+ESTADO 5A — LISTA PRINCIPAL DE BLOCOS
+Barra superior:
+Guia de Blocos
+📍 Rio de Janeiro
+[🔍 Buscar]  [⚙️ Filtros]
+Banner offline:
+📥 GUIA BAIXADO · MODO OFFLINE ATIVO
+   Atualizado há 23 minutos
+   [Atualizar agora]
+Filtros rápidos (chips horizontais):
+[Todos] [Hoje] [Amanhã] [Próximos] [Gratuitos] [Com abadá] [Favoritos]
+Lista de blocos:
+
+Bloco 1 — Acontecendo agora:
+╔══════════════════════════════════════╗
+║  🟢 ACONTECENDO AGORA               ║
+║                                      ║
+║  CORDÃO DO BOITATÁ                   ║
+║  Centro RJ · Praça XV → Cinelândia  ║
+║                                      ║
+║  Iniciou: 16h00                      ║
+║  Tempo restante estimado: ~2h        ║
+║  ★ 4.9  ·  12.400 confirmados       ║
+║                                      ║
+║  🎵 Samba tradicional carioca        ║
+║  🚶 Percurso: 3,2km                  ║
+║  🚰 Banheiros: Praça XV e Cinelândia ║
+║  🍺 Patrocinador: Brahma             ║
+║                                      ║
+║  📡 INFO VIA MESH                    ║
+║  "Bloco vira na Rua do Ouvidor       ║
+║   em ~5 minutos" · da galera         ║
+║                                      ║
+║  [📍 Ver no mapa]  [❤️ Favoritar]   ║
+╚══════════════════════════════════════╝
+
+Bloco 2 — Amanhã:
+╔══════════════════════════════════════╗
+║  📅 AMANHÃ                          ║
+║                                      ║
+║  MONOBLOCO                           ║
+║  Aterro do Flamengo                  ║
+║                                      ║
+║  Dom, 15 fev · Concentração: 13h    ║
+║  ★ 5.0  ·  31.000 confirmados       ║
+║                                      ║
+║  🎵 MPB + Axé                        ║
+║  🎟️ Gratuito · Acesso livre          ║
+║                                      ║
+║  [📍 Ver no mapa]  [❤️ Favoritar]   ║
+╚══════════════════════════════════════╝
+
+Bloco 3 — Com ingresso:
+╔══════════════════════════════════════╗
+║  📅 SÁB 14 FEV                      ║
+║                                      ║
+║  BLOCO DA PRETA                      ║
+║  Parque do Flamengo                  ║
+║                                      ║
+║  Concentração: 14h00                 ║
+║  ★ 4.8  ·  8.700 confirmados        ║
+║                                      ║
+║  🎵 Pagode + Funk + Pop              ║
+║  🎟️ Com abadá · R$ 180 – R$ 320     ║
+║                                      ║
+║  [🎟️ Comprar abadá]                 ║
+║  [📍 Ver no mapa]                    ║
+╚══════════════════════════════════════╝
+
+ESTADO 5B — DETALHE DO BLOCO
+Tela interna do bloco:
+← Blocos
+
+CORDÃO DO BOITATÁ
+────────────────────────────────────────
+
+[MAPA ESTÁTICO DO PERCURSO]
+Praça XV → Candelária → Cinelândia
+3,2km · duração média 3h
+
+● ACONTECENDO AGORA
+  Posição estimada: Rua do Ouvidor
+
+────────────────────────────────────────
+📅  Sábado, 14 de fevereiro de 2026
+⏰  Concentração: 16h00
+📍  Praça XV — Centro RJ
+🎵  Samba tradicional carioca
+👥  12.400 confirmados
+🎟️  Gratuito · Acesso livre
+🌐  cordaodobotata.com.br
+────────────────────────────────────────
+
+PONTOS IMPORTANTES NO PERCURSO
+────────────────────────────────────────
+🚰  Água · Praça XV (início)
+🚰  Água · Largo da Misericórdia
+🚻  Banheiro · Praça XV
+🚻  Banheiro · Cinelândia (fim)
+🚑  Primeiros Socorros · Candelária
+🍺  Bar oficial Brahma · 3 pontos
+────────────────────────────────────────
+
+ATUALIZAÇÕES VIA MESH
+(informações de quem está no bloco)
+────────────────────────────────────────
+📡  "Bloco vira na Rua do Ouvidor
+     em ~5 min" · há 2min · 14 curtidas
+
+📡  "Trânsito liberado pela Rua
+     Primeiro de Março" · há 8min
+
+📡  "Banheiro do Largo lotado,
+     vai no da Candelária" · há 15min
+────────────────────────────────────────
+
+[❤️ Favoritar]  [📤 Compartilhar]
+[📡 Mandar info via Mesh]
+
+ESTADO 5C — MAPA DO BLOCO (offline)
+Tela de mapa:
+← Cordão do Boitatá
+
+[ÁREA DE MAPA OFFLINE]
+[marcadores: Você / Percurso / Pontos]
+
+LEGENDA:
+──────────────────────────────────
+[📍] Você     [🔵] Percurso
+[🚰] Água     [🚻] Banheiro
+[🚑] Saúde   [🍺] Bar oficial
+[🚨] Segurança
+──────────────────────────────────
+
+● Posição do bloco em tempo real
+  via informações Mesh da galera
+
+[−] [+] [📍 Me centralizar]
+
+
+TELA 6 — BOTÃO DE SEGURANÇA
+
+ESTADO 6A — CONFIGURAÇÃO INICIAL (primeira vez)
+Tela de setup:
+🛡️ BOTÃO DE SEGURANÇA
+
+Configure uma vez.
+Torça para nunca precisar.
+Mas se precisar: funciona.
+
+Como funciona:
+──────────────────────────────────
+1. Você mantém o botão pressionado
+   por 3 segundos
+
+2. O app envia sua localização
+   para seus contatos de emergência
+
+3. Um alerta silencioso vai
+   para os nós Mesh próximos
+   (podem ser seguranças do evento)
+
+4. Seu celular entra em
+   modo de proteção automática
+
+Tudo isso sem precisar de internet.
+──────────────────────────────────
+
+PASSO 1 DE 3: Contatos de emergência
+
+Quem deve ser avisado primeiro?
+
+[avatar] Mãe — (11) 99999-0001  [✓ Adicionado]
+[avatar] Rafa — (21) 98888-0002  [✓ Adicionado]
+[+ Adicionar contato]
+
+[Próximo →]
+
+Passo 2:
+🛡️ BOTÃO DE SEGURANÇA
+
+PASSO 2 DE 3: Mensagem de alerta
+
+O que seus contatos vão receber:
+
+──────────────────────────────────
+"⚠️ ALERTA FOLIAAPP
+ Caio Mendonça ativou o
+ Botão de Segurança.
+
+ Última localização conhecida:
+ [LINK DO MAPA]
+
+ Horário: 22h14 · Sáb 14 fev
+
+ Se não conseguir contato
+ em 10 minutos, considere
+ acionar emergência."
+──────────────────────────────────
+
+[✏️ Personalizar mensagem]
+[Próximo →]
+
+Passo 3:
+🛡️ BOTÃO DE SEGURANÇA
+
+PASSO 3 DE 3: Modo de proteção
+
+Ao ativar, o app pode:
+
+[✓] Bloquear acesso ao celular
+    remotamente via Mesh
+
+[✓] Registrar áudio ambiente
+    por 60 segundos
+
+[ ] Ligar automaticamente
+    para contato 1
+    (requer confirmação)
+
+──────────────────────────────────
+[✓] Li e aceito os termos de uso
+──────────────────────────────────
+
+[FINALIZAR CONFIGURAÇÃO]
+
+Confirmação:
+✅ BOTÃO DE SEGURANÇA CONFIGURADO
+
+2 contatos adicionados
+Modo de proteção: ativo
+
+Para acionar:
+Mantenha o botão laranja
+pressionado por 3 segundos.
+Onde quer que ele apareça no app.
+
+Nenhuma internet necessária.
+
+[Testar (sem enviar alertas reais)]
+[Voltar para Home]
+
+ESTADO 6B — BOTÃO NA HOME (sempre visível)
+Barra flutuante persistente:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[🛡️ SEGURANÇA — pressione 3seg]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ESTADO 6C — ACIONAMENTO (animação de contagem)
+Tela ao pressionar:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛡️
+
+    [CÍRCULO DE PROGRESSO]
+         3... 2... 1...
+
+   Solte para cancelar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ESTADO 6D — ALERTA DISPARADO
+Tela pós-acionamento:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚨 ALERTA ENVIADO
+
+Sua localização foi enviada para:
+✅ Mãe · (11) 99999-0001
+✅ Rafa · (21) 98888-0002
+
+Alerta Mesh enviado para
+3 nós próximos.
+
+Horário: 22h14
+Local: Rua do Ouvidor, 45 · Centro RJ
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[ESTOU BEM — cancelar alerta]
+[Ligar para emergências: 190]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ESTADO 6E — ALERTA RECEBIDO (do lado do contato de emergência)
+SMS/notificação que o contato recebe:
+⚠️ ALERTA FOLIAAPP
+
+Caio Mendonça ativou o
+Botão de Segurança.
+
+Última localização:
+maps.app/foliaapp/caio-live
+
+Horário: 22h14 · Sáb 14 fev
+
+Se não conseguir contato
+em 10 minutos, considere
+acionar emergência.
+
+— FoliaApp · Segurança
+
+
+TELA 7 — PERFIL DO USUÁRIO
+
+ESTADO 7A — PERFIL COMPLETO
+Barra superior:
+← Perfil
+[✏️ Editar]
+Header do perfil:
+╔════════════════════════════════╗
+║                                ║
+║    [FOTO DE AVATAR / EMOJI]    ║
+║                                ║
+║    Caio Mendonça               ║
+║    @caiofolia                  ║
+║    Rio de Janeiro · RJ         ║
+║                                ║
+║    🎉 4° Carnaval no FoliaApp  ║
+╚════════════════════════════════╝
+Estatísticas pessoais (dados fake divertidos):
+SUA FOLIA EM NÚMEROS
+──────────────────────────────────
+🎊  Blocos curtidos: 23
+📍  Km percorridos na folia: 47,3km
+👥  Grupos criados: 8
+💬  Conexões via Match: 12
+🛡️  Alertas de segurança: 0
+⭐  Avaliações de blocos: 14
+──────────────────────────────────
+Medalhas / conquistas:
+CONQUISTAS
+──────────────────────────────────
+🏅 Folião Veterano
+   4 carnavais seguidos
+
+🏅 Radar Mestre
+   Grupo nunca se perdeu
+
+🏅 Explorador
+   10+ blocos diferentes
+
+🔒 Segurança Primeiro
+   Configure o botão de segurança
+   [Configurar agora]
+
+🔒 Conector Social
+   Faça seu primeiro match
+   [Ativar Match]
+──────────────────────────────────
+Configurações do perfil:
+CONFIGURAÇÕES
+──────────────────────────────────
+[👤] Editar informações pessoais
+[🔔] Notificações
+[📡] Configurações de Mesh
+[🛡️] Botão de Segurança
+[🎟️] Meus ingressos
+[👥] Meus grupos
+[🌙] Tema escuro / claro
+[🔒] Privacidade e dados
+[❓] Ajuda e suporte
+[⭐] Avaliar o app
+[↩️] Sair da conta
+──────────────────────────────────
+
+ESTADO 7B — CONFIGURAÇÕES DE MESH
+Tela de configurações técnicas:
+← Configurações de Mesh
+
+REDE MESH
+──────────────────────────────────
+[●] Mesh ativo em segundo plano
+    Mantém você localizável pelo
+    grupo mesmo com app fechado.
+    Impacto na bateria: baixo
+
+[●] Compartilhar localização
+    com meu grupo
+
+[ ] Ser nó de retransmissão
+    público
+    Ajuda foliões sem grupo.
+    Seu celular retransmite
+    mensagens anônimas de outros.
+
+[ ] Nó de ponto de venda
+    (apenas para parceiros)
+──────────────────────────────────
+
+PRIVACIDADE
+──────────────────────────────────
+[●] Localização só para
+    meu grupo
+
+[ ] Localização visível para
+    Match de Proximidade
+
+[●] Ocultar localização exata
+    (mostra apenas distância aprox.)
+──────────────────────────────────
+
+STATUS TÉCNICO
+──────────────────────────────────
+Versão BLE: 5.0 ✅
+Protocolo Mesh: SIG certificado ✅
+Criptografia: AES-128 ✅
+Nós detectados agora: 0
+──────────────────────────────────
+
+ESTADO 7C — HISTÓRICO DE CARNAVAIS
+Tela de memórias:
+← Minha Folia
+
+CARNAVAL 2025
+──────────────────────────────────
+🎊 8 blocos curtidos
+📍 31,2km percorridos
+👥 Grupo de 6 pessoas
+💬 3 conexões via Match
+
+Blocos: Monobloco, Boitatá,
+Bloco da Preta, Sargento Pimenta...
+──────────────────────────────────
+
+CARNAVAL 2024
+──────────────────────────────────
+🎊 5 blocos curtidos
+📍 22,8km percorridos
+──────────────────────────────────
+
+CARNAVAL 2023
+──────────────────────────────────
+🎊 6 blocos curtidos
+📍 18,4km percorridos
+──────────────────────────────────
+
+[Compartilhar minha folia →]
+
+
+ELEMENTOS GLOBAIS DO APP
+
+NOTIFICAÇÕES PUSH (exemplos para todas as telas)
+— "Carnaval em 7 dias. Baixe o
+   guia de blocos agora enquanto
+   tem WiFi. 📥"
+
+— "Rafa acabou de entrar na rede
+   Mesh. O grupo está se formando."
+
+— "Seu bloco começa em 1 hora.
+   Rua Primeiro de Março · Centro"
+
+— "Duda se afastou do grupo.
+   Última loc: Arco do Teles."
+
+— "3 pessoas próximas ativaram
+   o Match de Proximidade."
+
+— "⚡ Bloco muda de rota em ~10min.
+   Info da galera via Mesh."
+
+— "Retire seu abadá hoje das 14h
+   às 19h — Portão A."
+
+— "Bateria abaixo de 20%.
+   Modo Mesh de baixo consumo
+   ativado automaticamente."
+
+MICROCÓPIAS GLOBAIS (textos de suporte, erros, estados vazios)
+Estados de carregamento:
+"Conectando na rede Mesh..."
+"Baixando guia de blocos..."
+"Sincronizando localização do grupo..."
+"Procurando nós próximos..."
+Estados vazios:
+(Sem blocos favoritos)
+"Você ainda não favoritou nenhum bloco.
+ Explore o guia e marque os que
+ você quer curtir."
+
+(Sem grupo formado)
+"Seu grupo está vazio.
+ Adicione amigos antes da festa.
+ É eles que vão aparecer no Radar."
+
+(Sem ingressos)
+"Nenhum ingresso ainda.
+ Adicione seu QR Code ou compre
+ direto pelo FoliaApp."
+
+(Match sem resultados)
+"Ninguém próximo com modo ativo agora.
+ Quanto mais gente usar,
+ mais vai aparecer aqui."
+Mensagens de erro:
+"Sem conexão com internet.
+ Modo offline ativo — a maioria das
+ funções continua funcionando."
+
+"Rede Mesh fraca.
+ Localizações podem demorar mais."
+
+"QR Code inválido ou já utilizado."
+
+"Ingresso não encontrado.
+ Verifique o código e tente de novo."
+Confirmações e feedbacks:
+"✅ Grupo atualizado"
+"✅ Ingresso adicionado"
+"✅ Bloco favoritado"
+"✅ Botão de segurança configurado"
+"✅ Localização compartilhada via Mesh"
+"✅ Áudio enviado"
+"👋 Aceno enviado para Ana"
+"📥 Guia baixado — pronto para usar offline"
+
+ONBOARDING — 4 TELAS DE ENTRADA (primeira abertura do app)
+Tela 1:
+FoliaApp
+
+O app que funciona
+quando a internet
+não funciona.
+
+[•  ○  ○  ○]
+[Próximo →]
+Tela 2:
+📡 REDE MESH
+
+Seu celular vira um nó
+de uma rede privada.
+
+Encontre seus amigos
+mesmo sem 4G ou 5G.
+
+No meio da multidão.
+No pico da festa.
+Sempre.
+
+[←]  [•  ●  ○  ○]  [→]
+Tela 3:
+🎟️ TUDO NUM LUGAR SÓ
+
+Ingressos, abadás,
+QR Codes e guia de blocos.
+
+Tudo disponível offline.
+Tudo funciona sem sinal.
+
+Chega de printscreen
+de e-mail na fila
+com 1% de bateria.
+
+[←]  [○  ○  ●  ○]  [→]
+Tela 4:
+🛡️ SEGURANÇA REAL
+
+O Botão de Segurança
+funciona sem internet.
+
+Sua localização chega
+para quem importa
+mesmo sem sinal.
+
+Porque a festa tem
+que ser só alegria.
+
+[←]  [○  ○  ○  ●]
+[COMEÇAR]
+
+INSTRUÇÕES PARA A IA QUE VAI DESENVOLVER
+(Briefing técnico — não aparece no app)
+Dados fake mas realistas a manter consistentes em todas as telas:
+Usuário logado: Caio Mendonça / @caiofolia / Rio de Janeiro RJ
+Grupo: Rafa, Mari, Duda, Bia, João, Carol
+Evento principal: Cordão do Boitatá · Sáb 14 fev · 16h · Centro RJ
+Evento secundário: Carnabeirão 2026 · Sex 13 fev · 20h · Ribeirão Preto
+Código ingresso 1: CB2026-00847-GRL
+Status Mesh: 14 nós detectados / 3 de 7 amigos online
+Amigos online no Radar: Mari (80m), Rafa (320m), Bia (1,2km), João (450m), Carol (210m)
+Amigo sem sinal: Duda · última loc: Arco do Teles · 18min atrás
+Match próximos: Ana 26 / 280m, Pedro 29 / 410m, Lua 24 / 90m
+Bloco acontecendo agora: Cordão do Boitatá
+Última atualização Mesh do bloco: "vira na Rua do Ouvidor em ~5min"
+Comportamentos de simulação por funcionalidade:
+RADAR: mostrar nós pulsando no mapa, distâncias mudando levemente a cada 10seg, Duda sempre sem sinal
+
+MESH STATUS: ícone pulsando verde quando ativo, contador de nós visível, degradar para amarelo com menos de 5 nós
+
+MATCH: cards aparecem com animação de entrada, ao acenar mostrar feedback imediato, conversa via "áudio fake" com onda de áudio animada
+
+CARTEIRA: QR Code fake mas visualmente correto (pode ser qualquer QR), brilho da tela sobe automaticamente ao abrir ingresso
+
+GUIA DE BLOCOS: mapa estático com percurso desenhado, ponto do bloco "em movimento" simulado com posição levemente diferente a cada visita
+
+BOTÃO DE SEGURANÇA: contagem regressiva real de 3 segundos com haptic feedback simulado, tela vermelha pulsante durante contagem
+
+GERAL: todas as telas funcionam sem nenhuma chamada de API real, todos os dados são hardcoded nos componentes conforme especificado acima
